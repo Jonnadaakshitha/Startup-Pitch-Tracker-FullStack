@@ -28,11 +28,13 @@ if (isset($_POST['login'])) {
             $_SESSION['username'] = $user['username'];
             $_SESSION['role'] = $user['role'];
 
-            // REDIRECT: Based on role
+            // REDIRECT: Updated for Task 4 Real-World Project
             if ($user['role'] == 'admin') {
+                // Sent to the Admin Analytics Command Center
                 header("Location: admin/dashboard.php");
             } else {
-                header("Location: profile.php");
+                // Sent to the Founder Pitch Management Hub
+                header("Location: dashboard.php"); 
             }
             exit();
         } else {
